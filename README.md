@@ -975,6 +975,9 @@ Operational security properties:
 - **Release integrity**: SHA-256 sums, CycloneDX SBOM and GitHub build provenance attestations for
   release archives.
 
+A backdoor and supply-chain review of commit `3cb0638` found no evidence of compromise; see
+[SECURITY_AUDIT.md](SECURITY_AUDIT.md) for the method, findings and deployment recommendations.
+
 ---
 
 ## About this project
